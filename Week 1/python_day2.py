@@ -27,13 +27,40 @@ why? -  we need th condition true as num should always be more than 0: if this i
 '''
 this will provide index startiung from 0 to the list.
 '''
-for i, item in enumerate(["apple", "banana", "coconut"]):
-    print(i, item)
+# for i, item in enumerate(["apple", "banana", "coconut"]):
+#     print(i, item)
 
 '''Functions, parameters and return values'''
-name = 'Abhinay'
+# name = 'Abhinay'
 
-def greet(name, greeting='Hey'):
-    return f"{greeting}, {name}"
+# def greet(name, greeting='Hey'):
+#     return f"{greeting}, {name}"
 
-print(greet(name))
+# print(greet(name))
+
+
+#concatenation
+
+fname='abhinay'
+lname='mahajan'
+
+fullname = fname + " " + lname
+print(fullname)
+
+# we can combine 2 lists as well as tuples as well
+
+list1=[1,2,3]
+list2=[4,5,6]
+
+c_list = list1 + list2
+print(c_list)
+
+tuple1=(1,2,3)
+tuple2=(4,5,6)
+c_tuple = tuple1 + tuple2
+print(c_tuple)
+
+
+words = ['Python', 'is', 'awesome']
+sentence = " ".join(words)
+print(sentence)
